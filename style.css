@@ -1,0 +1,99 @@
+body {
+    background-color: teal;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 30px;
+    padding: 35px;
+}
+img {
+    width: fit-content;
+    height: fit-content;
+    border-radius: 50px;
+    border: 10px solidgrey;
+    padding: 20px;
+    margin: 3px;
+}
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    flex-wrap: wrap-reverse;
+    margin-top: 5px;
+    align-items: flex-end;
+}
+.gallery img {
+    width: flex;
+    height: flex;
+    object-fit: cover;
+    border: 50px solid violet;
+    border-radius: 50px;
+    transition: transform 0.3s ease;
+}
+.gallery img:hover {
+    transform: scale(1.05);
+}
+h1 {
+    color: rgb(6, 6, 116);
+    border: 10px solid blue;
+    padding: 16px;
+    background-color: rgb(190, 190, 161);
+    font-size: 80px;
+    border-radius: 30px;
+    text-align: center;
+}
+h2 {
+    color: rgb(94, 3, 3);
+    font-size: 30px;
+    margin-top: 70px;
+    margin-bottom: 10px;
+}
+h4 {
+    font-size: 50px;
+    color: rgb(80, 20, 80);
+    margin-top: 50px;
+    text-align: center;
+}
+p {
+    color: p;
+    font-size: 45px;
+    line-height: 0.8;
+}
+ul {
+    font-size: 35px;
+    color: rgb(176, 204, 51);
+    margin-bottom: 10px;
+    line-height: 1.8;
+    text-spacing-trim: 10px;
+}
+button {
+    color: rgb(106, 122, 30);
+    display: inline-flex;
+    padding: 20px 30px;
+    border-radius: 20px;
+    font-size: 26px;
+    cursor: pointer;
+    background-color: lightblue;
+}
+button:hover {
+    background-color: rgb(68, 14, 194);
+}
+.container {
+    align-items: flex-end;
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.content {
+    flex: 5px;
+}
+.images {
+    margin-right: 1px;
+}
+.btn-neon {
+    background: #111;
+    color: #0ff;
+    border-radius: 2px solid 0ff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-shadow: 0 0 5px #0ff;
+    box-shadow: 0 0 10px #0ff;
+}
